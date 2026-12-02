@@ -1,0 +1,11 @@
+2026-12-02T01:12:04+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=portal.vindhya-health.internal rcode=NOERROR
+2026-12-02T01:12:19+05:30 client=10.22.4.18 host=ws-fin-09 qtype=AAAA qname=updates.ubuntu.com rcode=NOERROR
+2026-12-02T01:12:44+05:30 client=10.22.4.25 host=ws-hr-03 qtype=A qname=mail.vindhya-health.internal rcode=NOERROR
+2026-12-02T01:13:02+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=rhchjo.exfil.vindhya-telemetry.example rcode=NXDOMAIN
+2026-12-02T01:13:15+05:30 client=10.22.4.12 host=srv-db-01 qtype=A qname=ntp.vindhya-health.internal rcode=NOERROR
+2026-12-02T01:13:32+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=kuz.exfil.vindhya-telemetry.example rcode=NXDOMAIN
+2026-12-02T01:13:50+05:30 client=10.22.4.25 host=ws-hr-03 qtype=A qname=cdn.cloudflare.net rcode=NOERROR
+2026-12-02T01:14:03+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=i34j0u.exfil.vindhya-telemetry.example rcode=NXDOMAIN
+2026-12-02T01:14:18+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=auth.vindhya-health.internal rcode=NOERROR
+2026-12-02T01:14:34+05:30 client=10.22.4.18 host=ws-fin-09 qtype=A qname=y0a7.exfil.vindhya-telemetry.example rcode=NXDOMAIN
+2026-12-02T01:14:59+05:30 client=10.22.4.12 host=srv-db-01 qtype=A qname=backup.vindhya-health.internal rcode=NOERROR
